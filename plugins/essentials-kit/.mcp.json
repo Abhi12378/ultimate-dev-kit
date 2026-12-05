@@ -9,16 +9,6 @@
         "--mcp"
       ]
     },
-    "code-review-graph": {
-      "command": "uvx",
-      "args": [
-        "code-review-graph",
-        "serve"
-      ],
-      "env": {
-        "PYTHONUTF8": "1"
-      }
-    },
     "token-savior": {
       "command": "uvx",
       "args": [

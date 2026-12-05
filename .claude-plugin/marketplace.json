@@ -11,7 +11,15 @@
     {
       "name": "essentials-kit",
       "source": "./plugins/essentials-kit",
-      "description": "The bundle: installing it pulls in every other plugin here as a dependency, adds codegraph, code-review-graph, token-savior and browser-use MCP servers, and loads token-saving accuracy rules each session. /essentials-kit:setup adds the extras (rtk, firecrawl-local, ai-job-search)."
+      "description": "The bundle: installing it pulls in every other plugin here as a dependency, adds codegraph, code-review-graph, token-savior and browser-use MCP servers, and loads token-saving accuracy rules each session. /essentials-kit:setup adds the extras (rtk, firecrawl-local, ai-job-search).",
+      "keywords": [
+        "essentials",
+        "essentials-kit",
+        "bundle",
+        "token-saving",
+        "mcp",
+        "skills"
+      ]
     },
     {
       "name": "context-mode",
@@ -76,6 +84,63 @@
       "name": "zilliz-context",
       "source": "./plugins/zilliz-context",
       "description": "Optional, not part of the bundle: semantic code search MCP from zilliztech/claude-context. Asks for your OpenAI key and Zilliz Cloud endpoint and token on install."
+    },
+    {
+      "name": "code-review-graph",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tirth8205/code-review-graph.git"
+      },
+      "description": "Code knowledge graph: MCP server (via uvx), graph-update hooks, and skills (build-graph, debug-issue, explore-codebase, refactor-safely, review-changes). Upstream: tirth8205/code-review-graph.",
+      "keywords": [
+        "code-graph",
+        "review",
+        "refactor"
+      ]
+    },
+    {
+      "name": "browser-use",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/browser-use/browser-use.git",
+        "path": "skills"
+      },
+      "skills": [
+        "./"
+      ],
+      "description": "Browser Use skills: browser-use CLI, cloud, open-source library, QA and remote-browser. Upstream: browser-use/browser-use.",
+      "keywords": [
+        "browser",
+        "automation",
+        "scraping"
+      ]
+    },
+    {
+      "name": "ai-job-search",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ai-job-search-dev/ai-job-search.git",
+        "path": ".claude"
+      },
+      "description": "Optional, not in the bundle: job search commands, agents and skills. Its commands need the cloned project (tools/ scripts), so run them inside a clone of ai-job-search-dev/ai-job-search.",
+      "keywords": [
+        "jobs",
+        "career",
+        "cv"
+      ]
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sickn33/agentic-awesome-skills.git",
+        "path": "plugins/agentic-awesome-skills-claude"
+      },
+      "description": "Optional, not in the bundle: the full Agentic Awesome Skills library (3,000+ skills; adds many tokens to every session). The bundle includes the Essentials subset.",
+      "keywords": [
+        "skills",
+        "library"
+      ]
     }
   ]
 }

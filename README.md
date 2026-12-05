@@ -35,20 +35,27 @@ Config is per OS user, so every Claude account you sign in with on that machine 
 | crewai-skills | auto | plugin | [crewAIInc/skills](https://github.com/crewAIInc/skills) |
 | scroll-world | auto | plugin | [oso95/scroll-world](https://github.com/oso95/scroll-world) |
 | agentic-bundle-essentials | auto | plugin | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
+| agentic-awesome-skills (full, 3,000+ skills) | optional plugin | plugin | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
 | firecrawl | auto | plugin + MCP | [firecrawl/skills](https://github.com/firecrawl/skills) |
 | codegraph | auto | MCP (npx) | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) |
-| code-review-graph | auto | MCP (uvx) | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) |
+| code-review-graph | auto | plugin: MCP + hooks + 8 skills | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) |
 | token-savior | auto | MCP (uvx) | [Mibayy/token-savior](https://github.com/Mibayy/token-savior) |
-| browser-use | auto | MCP (uvx) | [browser-use/browser-use](https://github.com/browser-use/browser-use) |
+| browser-use | auto | plugin (6 skills) + MCP (uvx) | [browser-use/browser-use](https://github.com/browser-use/browser-use) |
 | claude-token-efficient + accuracy rules | auto | SessionStart hook | [drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient) |
 | rtk | setup | CLI + hook | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) |
 | firecrawl-local | setup (optional, Rust build) | MCP | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) |
 | claude-context | setup (optional, needs keys) | plugin `zilliz-context` | [zilliztech/claude-context](https://github.com/zilliztech/claude-context) |
-| ai-job-search | setup (optional clone) | project | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
+| ai-job-search | optional plugin `ai-job-search` + project clone | commands, agents, skills | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) |
 
 Each item keeps its own license. Plugin entries track each upstream's default branch, so updates come from the original authors.
 
-Not included: [cline](https://github.com/cline/cline). It is a separate VS Code coding agent, not a Claude plugin.
+Optional plugins install with `/plugin install <name>@essentials-kit`. They are left out of the bundle because they add many tokens (agentic-awesome-skills), need API keys (zilliz-context) or only work inside their own project (ai-job-search).
+
+Not included: [cline](https://github.com/cline/cline). It is a separate VS Code coding agent, not a Claude plugin; its repo's skills are for developing Cline itself. The `.claude/skills` in the rtk and codegraph repos are likewise for developing those tools, so they are not included.
+
+## Find it in /plugin
+
+After `/plugin marketplace add Abhi12378/essentials-kit`, open `/plugin`, go to **Discover** and search `essentials`. To list it for people who have not added the marketplace, it must be accepted into Anthropic's plugin directory.
 
 ## Claude Desktop and claude.ai
 
