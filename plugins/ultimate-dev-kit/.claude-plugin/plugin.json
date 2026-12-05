@@ -1,0 +1,31 @@
+{
+  "name": "ultimate-dev-kit",
+  "displayName": "Ultimate Dev Kit",
+  "version": "2.0.0",
+  "description": "The all-in-one Claude Code kit. One install adds 9 plugins (context-mode, token-optimizer, superpowers, crewai-skills, scroll-world, agentic-bundle-essentials, firecrawl, code-review-graph, browser-use), codegraph, token-savior and browser-use MCP servers, and token-saving accuracy rules loaded each session.",
+  "keywords": [
+    "ultimate",
+    "dev-kit",
+    "bundle",
+    "all-in-one",
+    "essentials",
+    "token-saving",
+    "mcp",
+    "skills"
+  ],
+  "author": {
+    "name": "ultimate-dev-kit contributors"
+  },
+  "license": "MIT",
+  "dependencies": [
+    "context-mode",
+    "token-optimizer",
+    "superpowers",
+    "crewai-skills",
+    "scroll-world",
+    "agentic-bundle-essentials",
+    "firecrawl",
+    "code-review-graph",
+    "browser-use"
+  ]
+}

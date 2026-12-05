@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Semantic code search MCP server (zilliztech/claude-context). Needs an OpenAI API key and a Zilliz Cloud endpoint and token.",
   "author": {
-    "name": "essentials-kit contributors"
+    "name": "ultimate-dev-kit contributors"
   },
   "license": "MIT",
   "homepage": "https://github.com/zilliztech/claude-context",

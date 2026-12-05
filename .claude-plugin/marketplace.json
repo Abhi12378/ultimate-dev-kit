@@ -1,21 +1,23 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "essentials-kit",
+  "name": "ultimate-dev-kit",
   "owner": {
-    "name": "essentials-kit contributors"
+    "name": "ultimate-dev-kit contributors"
   },
   "metadata": {
-    "description": "One marketplace for a token-saving, accuracy-first Claude Code setup. Plugins are pulled from their upstream repos; nothing is copied or modified."
+    "description": "Ultimate Dev Kit: one install for a token-saving, accuracy-first Claude Code setup. Plugins are pulled from their upstream repos; nothing is copied or modified."
   },
   "plugins": [
     {
-      "name": "essentials-kit",
-      "source": "./plugins/essentials-kit",
-      "description": "The bundle: installing it pulls in every other plugin here as a dependency, adds codegraph, code-review-graph, token-savior and browser-use MCP servers, and loads token-saving accuracy rules each session. /essentials-kit:setup adds the extras (rtk, firecrawl-local, ai-job-search).",
+      "name": "ultimate-dev-kit",
+      "source": "./plugins/ultimate-dev-kit",
+      "description": "The bundle: one install pulls in 9 plugins, 3 MCP servers and session rules. /ultimate-dev-kit:setup adds the extras (rtk, firecrawl-local, ai-job-search).",
       "keywords": [
-        "essentials",
-        "essentials-kit",
+        "ultimate",
+        "dev-kit",
         "bundle",
+        "all-in-one",
+        "essentials",
         "token-saving",
         "mcp",
         "skills"

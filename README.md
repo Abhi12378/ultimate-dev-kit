@@ -1,4 +1,4 @@
-# essentials-kit
+# Ultimate Dev Kit
 
 A Claude Code plugin marketplace that installs a token-saving, accuracy-first setup with one command. Plugins are pulled from their upstream repos at install time. This repo copies none of their code.
 
@@ -9,8 +9,8 @@ Requires Claude Code v2.1.319 or later, Node.js 22+, `uv` and git.
 In Claude Code:
 
 ```
-/plugin marketplace add Abhi12378/essentials-kit
-/plugin install essentials-kit@essentials-kit
+/plugin marketplace add Abhi12378/ultimate-dev-kit
+/plugin install ultimate-dev-kit@ultimate-dev-kit
 ```
 
 That one install adds everything marked **auto** below. Then run `/reload-plugins` (or restart Claude Code).
@@ -18,7 +18,7 @@ That one install adds everything marked **auto** below. Then run `/reload-plugin
 For the extras marked **setup**, run:
 
 ```
-/essentials-kit:setup
+/ultimate-dev-kit:setup
 ```
 
 It asks before any step that needs an account, an API key or a long build.
@@ -49,14 +49,14 @@ Config is per OS user, so every Claude account you sign in with on that machine 
 
 Each item keeps its own license. Plugin entries track each upstream's default branch, so updates come from the original authors.
 
-Optional plugins install with `/plugin install <name>@essentials-kit`. They are left out of the bundle because they add many tokens (agentic-awesome-skills), need API keys (zilliz-context) or only work inside their own project (ai-job-search).
+Optional plugins install with `/plugin install <name>@ultimate-dev-kit`. They are left out of the bundle because they add many tokens (agentic-awesome-skills), need API keys (zilliz-context) or only work inside their own project (ai-job-search).
 
 Not included: [cline](https://github.com/cline/cline). It is a separate VS Code coding agent, not a Claude plugin; its repo's skills are for developing Cline itself. The `.claude/skills` in the rtk and codegraph repos are likewise for developing those tools, so they are not included.
 
 ## Find it in /plugin
 
-After `/plugin marketplace add Abhi12378/essentials-kit`, open `/plugin`, go to **Discover** and search `essentials`. To list it for people who have not added the marketplace, it must be accepted into Anthropic's plugin directory.
+After `/plugin marketplace add Abhi12378/ultimate-dev-kit`, open `/plugin`, go to **Discover** and search `essentials`. To list it for people who have not added the marketplace, it must be accepted into Anthropic's plugin directory.
 
 ## Claude Desktop and claude.ai
 
-The Desktop app's Code tab uses Claude Code, so it gets everything above. The Chat tab loads only MCP servers; `/essentials-kit:setup` can add them. claude.ai in the browser cannot run plugins or local MCP servers; paste `plugins/essentials-kit/hooks/rules.md` into Settings > Profile instead.
+The Desktop app's Code tab uses Claude Code, so it gets everything above. The Chat tab loads only MCP servers; `/ultimate-dev-kit:setup` can add them. claude.ai in the browser cannot run plugins or local MCP servers; paste `plugins/ultimate-dev-kit/hooks/rules.md` into Settings > Profile instead.
