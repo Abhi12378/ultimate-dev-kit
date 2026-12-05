@@ -1,0 +1,24 @@
+{
+  "name": "essentials-kit",
+  "version": "1.1.0",
+  "description": "One install for the whole kit: 7 plugins (context-mode, token-optimizer, superpowers, crewai-skills, scroll-world, agentic-bundle-essentials, firecrawl), 4 MCP servers (codegraph, code-review-graph, token-savior, browser-use) and token-saving accuracy rules loaded each session.",
+  "keywords": [
+    "bundle",
+    "setup",
+    "token-saving",
+    "mcp"
+  ],
+  "author": {
+    "name": "essentials-kit contributors"
+  },
+  "license": "MIT",
+  "dependencies": [
+    "context-mode",
+    "token-optimizer",
+    "superpowers",
+    "crewai-skills",
+    "scroll-world",
+    "agentic-bundle-essentials",
+    "firecrawl"
+  ]
+}

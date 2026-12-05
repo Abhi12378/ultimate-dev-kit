@@ -1,0 +1,32 @@
+{
+  "name": "zilliz-context",
+  "version": "1.0.0",
+  "description": "Semantic code search MCP server (zilliztech/claude-context). Needs an OpenAI API key and a Zilliz Cloud endpoint and token.",
+  "author": {
+    "name": "essentials-kit contributors"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/zilliztech/claude-context",
+  "userConfig": {
+    "openai_api_key": {
+      "type": "string",
+      "title": "OpenAI API key",
+      "description": "Used to create code embeddings",
+      "sensitive": true,
+      "required": true
+    },
+    "milvus_address": {
+      "type": "string",
+      "title": "Zilliz Cloud endpoint",
+      "description": "Public endpoint of your Zilliz Cloud cluster",
+      "required": true
+    },
+    "milvus_token": {
+      "type": "string",
+      "title": "Zilliz Cloud token",
+      "description": "API key for your Zilliz Cloud cluster",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

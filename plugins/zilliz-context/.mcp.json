@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "claude-context": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@zilliz/claude-context-mcp@latest"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "${user_config.openai_api_key}",
+        "MILVUS_ADDRESS": "${user_config.milvus_address}",
+        "MILVUS_TOKEN": "${user_config.milvus_token}"
+      }
+    }
+  }
+}

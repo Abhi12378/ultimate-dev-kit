@@ -1,0 +1,81 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "essentials-kit",
+  "owner": {
+    "name": "essentials-kit contributors"
+  },
+  "metadata": {
+    "description": "One marketplace for a token-saving, accuracy-first Claude Code setup. Plugins are pulled from their upstream repos; nothing is copied or modified."
+  },
+  "plugins": [
+    {
+      "name": "essentials-kit",
+      "source": "./plugins/essentials-kit",
+      "description": "The bundle: installing it pulls in every other plugin here as a dependency, adds codegraph, code-review-graph, token-savior and browser-use MCP servers, and loads token-saving accuracy rules each session. /essentials-kit:setup adds the extras (rtk, firecrawl-local, ai-job-search)."
+    },
+    {
+      "name": "context-mode",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mksglu/context-mode.git",
+        "path": "plugins/claude-code"
+      },
+      "description": "Keeps large tool output out of the context window (sandboxed execution, FTS5 search). Upstream: mksglu/context-mode."
+    },
+    {
+      "name": "token-optimizer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alexgreensh/token-optimizer.git"
+      },
+      "description": "Audit and fix context window usage. Upstream: alexgreensh/token-optimizer."
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git"
+      },
+      "description": "TDD, debugging, planning and code-review skills. Upstream: obra/superpowers."
+    },
+    {
+      "name": "crewai-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/crewAIInc/skills.git",
+        "path": "skills"
+      },
+      "description": "CrewAI agent, task, flow and deployment skills. Upstream: crewAIInc/skills."
+    },
+    {
+      "name": "scroll-world",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oso95/scroll-world.git"
+      },
+      "description": "Scroll-scrubbed 3D landing pages (needs a Higgsfield or Monid account to render). Upstream: oso95/scroll-world."
+    },
+    {
+      "name": "agentic-bundle-essentials",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sickn33/agentic-awesome-skills.git",
+        "path": "plugins/agentic-bundle-essentials"
+      },
+      "description": "Essentials bundle from Agentic Awesome Skills (planning, lint, TDD, debugging, git). Upstream: sickn33/agentic-awesome-skills."
+    },
+    {
+      "name": "firecrawl",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/firecrawl/skills.git"
+      },
+      "description": "Firecrawl scrape, search, crawl and map skills plus the firecrawl-mcp server (set FIRECRAWL_API_KEY for full limits). Upstream: firecrawl/skills."
+    },
+    {
+      "name": "zilliz-context",
+      "source": "./plugins/zilliz-context",
+      "description": "Optional, not part of the bundle: semantic code search MCP from zilliztech/claude-context. Asks for your OpenAI key and Zilliz Cloud endpoint and token on install."
+    }
+  ]
+}

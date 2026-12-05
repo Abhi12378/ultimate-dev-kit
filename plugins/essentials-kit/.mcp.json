@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@colbymchenry/codegraph",
+        "serve",
+        "--mcp"
+      ]
+    },
+    "code-review-graph": {
+      "command": "uvx",
+      "args": [
+        "code-review-graph",
+        "serve"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    "token-savior": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "token-savior-recall[mcp]",
+        "token-savior"
+      ],
+      "env": {
+        "TOKEN_SAVIOR_CLIENT": "claude-code",
+        "TOKEN_SAVIOR_PROFILE": "optimized",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "browser-use": {
+      "command": "uvx",
+      "args": [
+        "browser-use",
+        "--cli-mcp"
+      ]
+    }
+  }
+}
