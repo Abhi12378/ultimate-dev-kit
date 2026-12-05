@@ -6,7 +6,6 @@
     "name": "ultimate-dev-kit contributors"
   },
   "license": "MIT",
-  "homepage": "https://github.com/zilliztech/claude-context",
   "userConfig": {
     "openai_api_key": {
       "type": "string",
@@ -28,5 +27,10 @@
       "sensitive": true,
       "required": true
     }
-  }
+  },
+  "homepage": "https://github.com/Abhi12378/ultimate-dev-kit",
+  "repository": "https://github.com/Abhi12378/ultimate-dev-kit",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Abhi12378/ultimate-dev-kit/tree/main/plugins/zilliz-context#readme",
+  "supportUrl": "https://github.com/Abhi12378/ultimate-dev-kit/issues"
 }
